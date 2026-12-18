@@ -1,0 +1,282 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fffaf4;
+    color: #34251d;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: #fffaf4;
+}
+
+.logo {
+    font-size: 28px;
+    color: #432819;
+}
+
+.logo span {
+    color: #b77b45;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #34251d;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: #b77b45;
+}
+
+.nav-btn,
+.main-btn {
+    display: inline-block;
+    background: #9b633b;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover,
+.main-btn:hover {
+    background: #603a24;
+}
+
+/* Hero */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 70px 8%;
+    gap: 40px;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.subtitle {
+    color: #b77b45;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.subtitle) {
+    color: #76675d;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.hero-image {
+    flex: 1;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* About */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 90px 8%;
+    background: #f1e7dc;
+}
+
+.about-image,
+.about-content {
+    flex: 1;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.about-content h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.about-content > p:not(.subtitle) {
+    color: #76675d;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Menu */
+.menu {
+    padding: 90px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-heading > p:last-child {
+    color: #76675d;
+}
+
+.menu-container {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.menu-card {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #00000012;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.menu-card h3 {
+    margin: 18px 0 10px;
+}
+
+.menu-card p {
+    color: #76675d;
+    line-height: 1.6;
+}
+
+.menu-card h4 {
+    color: #a36c3e;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+/* Offer */
+.offer {
+    background: #432819;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+
+.offer h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.offer p {
+    margin-bottom: 25px;
+    color: #e8d8c9;
+}
+
+.offer .main-btn {
+    background: #bd895a;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 45px 20px;
+    background: #261810;
+    color: white;
+}
+
+footer .logo {
+    color: white;
+    margin-bottom: 15px;
+}
+
+footer p {
+    color: #d5c3b5;
+    margin: 12px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero,
+    .about {
+        flex-direction: column;
+        padding: 50px 6%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .about-content h2,
+    .section-heading h2,
+    .offer h2 {
+        font-size: 30px;
+    }
+
+    .menu-container {
+        flex-direction: column;
+    }
+
+    .menu-card img {
+        height: 250px;
+    }
+}
